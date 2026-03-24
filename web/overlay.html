@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            /* transparent background */
+            background-color: transparent;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-shadow: 2px 2px 4px #000000;
+        }
+        .container {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 5px solid rgba(255, 0, 0, 0.5);
+            box-sizing: border-box;
+            background: rgba(0, 0, 255, 0.2); /* Semi-transparent blue */
+        }
+        .marquee {
+            font-size: 3rem;
+            animation: move 5s linear infinite;
+        }
+        @keyframes move {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="marquee">CEF Overlay Rendered! ✨</div>
+    </div>
+</body>
+</html>

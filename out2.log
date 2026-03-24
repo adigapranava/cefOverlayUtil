@@ -1,0 +1,4 @@
+Entering main()...
+CefExecuteProcess returned: -1
+Usage: overlay --video <input.mp4> --html <overlay.html> --x <x> --y <y> --w <width> --h <height> -o <output.mp4>
+       Make sure to use file:// prefix for local HTML files.
